@@ -1,0 +1,28 @@
+{
+    "files.associations": {
+        "iostream": "cpp",
+        "initializer_list": "cpp",
+        "utility": "cpp",
+        "vector": "cpp",
+        "xstring": "cpp",
+        "xutility": "cpp",
+        "istream": "cpp",
+        "iterator": "cpp",
+        "ios": "cpp",
+        "type_traits": "cpp",
+        "third": "cpp",
+        "cmath": "cpp",
+        "list": "cpp",
+        "forward_list": "cpp",
+        "map": "cpp",
+        "xtree": "cpp",
+        "array": "cpp",
+        "chrono": "cpp",
+        "xhash": "cpp",
+        "filesystem": "cpp",
+        "iomanip": "cpp",
+        "string": "cpp"
+    },
+    "C_Cpp.errorSquiggles": "disabled",
+    "kiroAgent.configureMCP": "Disabled"
+}

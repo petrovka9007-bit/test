@@ -1,0 +1,27 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "build with SFML",
+            "type": "shell",
+            "command": "cl",
+            "args": [
+                "/std:c++17",
+                "/EHsc",
+                "/I", "C:\\SFML-2.6.2\\include",
+                "${file}",
+                "/link",
+                "/LIBPATH:C:\\SFML-2.6.2\\lib",
+                "sfml-window.lib",
+                "sfml-graphics.lib",
+                "sfml-system.lib",
+                "/Fe:${fileDirname}\\${fileBasenameNoExtension}.exe"
+            ],
+            "problemMatcher": ["$msCompile"],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            }
+        }
+    ]
+}
